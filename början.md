@@ -1,1 +1,0 @@
-här är enkla förklaringar på några kommandon i ubuntus terminal
