@@ -1,4 +1,4 @@
-För att uppdatera sitt system ska man använda
+## För att uppdatera sitt system ska man använda
 * apt update
 
 och sen
