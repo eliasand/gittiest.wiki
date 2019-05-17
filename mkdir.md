@@ -4,5 +4,5 @@
 
 mkdir kommandot skapar en ny map
 
-*mkdir [filnamn]
-*[filnamn] är vad du vill kalla filen
+* mkdir [filnamn]
+* [filnamn] är vad du vill kalla filen
